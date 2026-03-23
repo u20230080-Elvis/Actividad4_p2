@@ -1,0 +1,139 @@
+body {
+    color:rgb(29, 28, 31);
+    margin: 0;
+    font-family: "Rajdhani", sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(227, 141, 55);
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 900;
+    font-size: 8rem;;
+    margin: 20 auto 20 auto;
+}
+
+h2 {
+    color: rgb(227, 141, 55);
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 300;
+    font-size: 4rem;;
+    margin: 20 auto 20 auto;
+
+}
+
+.gris{
+    color: rgb(29, 28, 31);
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 300;
+    font-size: 4rem;;
+    margin: 20 auto 20 auto;
+}
+
+h3 {
+    color: rgb(227, 141, 55);
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 150;
+    font-size: 2rem;;
+    margin: 20 auto 20 auto;
+
+}
+
+hr{
+    color: rgb(227, 141, 55);
+}
+
+.seccion1 {
+    background-color: rgb(29, 28, 31);
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 0%;
+    overflow: hidden;
+
+}
+
+
+.seccion2 {
+    background-color:rgb(228, 228, 228);
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 20px;
+}
+
+.s2 {
+    color:rgb(29, 28, 31);
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 400;
+    font-size: 4rem;;
+    margin: 20 auto 20 auto;
+    padding: 0;
+
+}
+
+.tex1 {
+    font-family: "Roboto", sans-serif;
+    color:rgb(63, 61, 68);
+    font-size: 1rem;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-weight: 200;
+    text-align: center;
+
+}
+
+.tex2 {
+    font-family: "Roboto", sans-serif;
+    color:rgb(227, 141, 55);
+    font-size: 1rem;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-weight: 200;
+    text-align: center;
+
+}
+
+.iso {
+    position: relative;
+    width: 200px;
+    display: block;
+    margin: auto;
+    padding: 10px;
+}
+
+.yo {
+    width: 40%;
+    height: 40%;
+    object-fit: contain; 
+    float: left;
+    margin: 0%;
+}
+
+.sec3dad {
+    display: flex;
+    gap: 0%;
+    height: auto;
+}
+
+.sec3son1 {
+    flex: 1;
+    padding: 20px;
+    background-color: rgb(29, 28, 31);
+    position: relative;
+}
+
+.sec3son2 {
+    flex: 1;
+    padding: 20 px;
+    background-color: rgb(227, 141, 55);
+    position: relative;
+}
+
+a {
+    font-family: "Roboto", sans-serif;
+    color:rgb(63, 61, 68);
+    font-size: 1rem;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-weight: 200;
+    text-align: center;
+}
